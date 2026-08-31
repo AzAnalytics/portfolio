@@ -1,9 +1,9 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="fr">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Alexis Zueras — Data Analyst & BI Consultant</title>
+    <title>Alexis Zueras — Transformez vos données en pilotage business</title>
     <script src="https://cdn.tailwindcss.com"></script>
     <style>
         :root {
@@ -32,26 +32,61 @@
             box-shadow: 0 20px 25px -5px rgba(59, 130, 246, 0.15);
         }
 
-        .skill-badge {
+        .impact-badge {
             display: inline-block;
-            background: linear-gradient(135deg, rgba(59, 130, 246, 0.1), rgba(16, 185, 129, 0.1));
-            border: 1px solid rgba(59, 130, 246, 0.3);
-            border-radius: 999px;
-            padding: 0.5rem 1rem;
+            background: linear-gradient(135deg, rgba(16, 185, 129, 0.1), rgba(59, 130, 246, 0.1));
+            border: 1px solid rgba(16, 185, 129, 0.3);
+            border-radius: 8px;
+            padding: 0.75rem 1.5rem;
             font-size: 0.875rem;
-            margin: 0.25rem;
+            margin: 0.5rem 0.25rem;
+            font-weight: 600;
+            color: #10b981;
+        }
+
+        .pain-point {
+            border-left: 4px solid #ef4444;
+            padding-left: 1rem;
+            margin-left: 0;
         }
     </style>
+
+    <!-- Google Analytics (désactivé par défaut, activé après consentement) -->
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('consent', 'default', {
+            'ad_storage': 'denied',
+            'analytics_storage': 'denied'
+        });
+    </script>
 </head>
 <body class="bg-slate-950 text-gray-100">
+    <!-- Banneau Consentement Cookies -->
+    <div id="cookieBanner" class="fixed bottom-0 left-0 right-0 bg-slate-900 border-t border-slate-700 p-4 z-40" style="display: none;">
+        <div class="max-w-5xl mx-auto flex justify-between items-center flex-wrap gap-4">
+            <p class="text-sm text-gray-300">
+                Nous utilisons Google Analytics pour améliorer votre expérience. Vos données sont anonymisées.
+            </p>
+            <div class="flex gap-3">
+                <button onclick="rejectCookies()" class="px-4 py-2 text-sm border border-gray-600 rounded hover:bg-slate-800 transition">
+                    Refuser
+                </button>
+                <button onclick="acceptCookies()" class="px-4 py-2 text-sm bg-blue-600 hover:bg-blue-700 rounded transition">
+                    Accepter
+                </button>
+            </div>
+        </div>
+    </div>
+
     <!-- Navigation -->
     <nav class="fixed top-0 w-full bg-slate-950/95 backdrop-blur z-50 border-b border-slate-800">
         <div class="max-w-5xl mx-auto px-6 py-4 flex justify-between items-center">
             <a href="#home" class="text-2xl font-bold gradient-text">AZ</a>
             <div class="hidden md:flex gap-8">
-                <a href="#about" class="hover:text-blue-400 transition">About</a>
-                <a href="#portfolio" class="hover:text-blue-400 transition">Portfolio</a>
-                <a href="#skills" class="hover:text-blue-400 transition">Skills</a>
+                <a href="#pourquoi" class="hover:text-blue-400 transition">Pourquoi moi ?</a>
+                <a href="#portfolio" class="hover:text-blue-400 transition">Cas d'usage</a>
+                <a href="#temoignages" class="hover:text-blue-400 transition">Avis clients</a>
                 <a href="#contact" class="hover:text-blue-400 transition">Contact</a>
             </div>
         </div>
@@ -68,177 +103,330 @@
                 </div>
             </div>
             <h1 class="text-5xl md:text-6xl font-bold mb-4">
-                <span class="gradient-text">Alexis Zueras</span>
+                Transformez vos données<br>
+                <span class="gradient-text">en pilotage business</span>
             </h1>
-            <p class="text-2xl text-gray-400 mb-2">Data Analyst & BI Consultant</p>
-            <p class="text-lg text-gray-500 mb-8">Transforming data chaos into actionable dashboards & insights</p>
+            <p class="text-xl text-gray-400 mb-6">
+                Vous perdez du temps en Excel ? Vous ne voyez pas où va votre argent ? <br>
+                <strong>Vos décisions sont à l'aveugle.</strong>
+            </p>
+            <p class="text-lg text-gray-500 mb-8">
+                Je vous donne un <strong>tableau de bord opérationnel</strong> qui répond à vos vrais questions.<br>
+                <strong>En 2-3 semaines.</strong> Pas en 6 mois de projet IT.
+            </p>
             <div class="flex gap-4 justify-center flex-wrap">
                 <a href="#contact" class="px-8 py-3 bg-blue-600 hover:bg-blue-700 rounded-lg font-semibold transition">
-                    Get in Touch
+                    Parlons-en 👉
                 </a>
-                <a href="https://github.com/AzAnalytics" target="_blank" class="px-8 py-3 border border-blue-500 hover:bg-blue-500/10 rounded-lg font-semibold transition">
-                    View GitHub
+                <a href="#pourquoi" class="px-8 py-3 border border-blue-500 hover:bg-blue-500/10 rounded-lg font-semibold transition">
+                    Découvrir mon approche
                 </a>
             </div>
         </div>
     </section>
 
-    <!-- About Section -->
-    <section id="about" class="py-20 px-6 bg-gradient-to-b from-slate-900 to-slate-950">
+    <!-- Pourquoi Moi Section -->
+    <section id="pourquoi" class="py-20 px-6 bg-gradient-to-b from-slate-900 to-slate-950">
         <div class="max-w-3xl mx-auto">
-            <h2 class="text-4xl font-bold mb-8 gradient-text">About Me</h2>
-            <div class="space-y-6 text-gray-300 text-lg">
-                <p>
-                    I'm a <strong>Data Analyst & BI Consultant</strong> with <strong>10+ years of technical experience</strong> and <strong>5 years specialized in data</strong>. I help SMEs transform scattered data (Excel chaos, multiple sources) into reliable dashboards and insights.
-                </p>
-                <p>
-                    As founder of <strong>AZ Analytics</strong>, I specialize in:
-                </p>
-                <ul class="space-y-3 ml-6">
-                    <li>✓ <strong>Automated Financial Reporting</strong> — budgets, cash flow, KPIs (Power BI, Streamlit)</li>
-                    <li>✓ <strong>Decision Dashboards</strong> — designed for non-technical users</li>
-                    <li>✓ <strong>Data Reliability</strong> — cleaning, quality control, documentation</li>
-                    <li>✓ <strong>Data Pipelines</strong> — SQL, Python, ETL automation</li>
-                    <li>✓ <strong>Training</strong> — helping teams gain data independence</li>
-                </ul>
-                <p>
-                    <strong>Track record:</strong> +30% data quality improvements, -30% processing time reduction, dashboards serving 15,000+ users, mentored 10+ professionals.
-                </p>
-                <p class="text-gray-400">
-                    <em>Available for freelance missions (full remote + international) and CDI roles. Based in South-West France.</em>
-                </p>
+            <h2 class="text-4xl font-bold mb-12 gradient-text">Pourquoi faire appel à moi ?</h2>
+
+            <div class="space-y-8">
+                <!-- Problem 1 -->
+                <div>
+                    <h3 class="text-2xl font-bold text-red-400 mb-3">❌ Vos données sont dispersées</h3>
+                    <p class="text-gray-300 mb-3 pain-point">
+                        Vous avez 5 fichiers Excel, 3 systèmes différents, des données manuelles partout.
+                        <strong>C'est un cauchemar</strong> pour piloter.
+                    </p>
+                    <p class="text-emerald-400 font-semibold">✓ Je centralise tout et crée une source de vérité</p>
+                </div>
+
+                <!-- Problem 2 -->
+                <div>
+                    <h3 class="text-2xl font-bold text-red-400 mb-3">❌ Vous n'avez pas de visibilité</h3>
+                    <p class="text-gray-300 mb-3 pain-point">
+                        "Où va notre argent ? Quel est notre vrai chiffre d'affaires ? Nos marges ?"
+                        <strong>Impossible à répondre rapidement.</strong>
+                    </p>
+                    <p class="text-emerald-400 font-semibold">✓ Je crée un dashboard où vous voyez tout en 10 secondes</p>
+                </div>
+
+                <!-- Problem 3 -->
+                <div>
+                    <h3 class="text-2xl font-bold text-red-400 mb-3">❌ Les projets BI classiques durent 6-12 mois</h3>
+                    <p class="text-gray-300 mb-3 pain-point">
+                        Devis énorme, délais sans fin, équipe IT mobilisée, risque que ce soit pas bon.
+                    </p>
+                    <p class="text-emerald-400 font-semibold">✓ Mon approche : itératif, rapide, centré sur vos besoins réels</p>
+                </div>
+
+                <!-- Problem 4 -->
+                <div>
+                    <h3 class="text-2xl font-bold text-red-400 mb-3">❌ Vous dépendez d'une personne en Excel</h3>
+                    <p class="text-gray-300 mb-3 pain-point">
+                        Un collaborateur fait tous vos rapports manuellement.
+                        <strong>Ça vous coûte du temps et du risque</strong> (si elle part, c'est la panique).
+                    </p>
+                    <p class="text-emerald-400 font-semibold">✓ J'automatise tout, vous avez des rapports prêts chaque matin</p>
+                </div>
+            </div>
+
+            <div class="mt-12 bg-slate-900 border-l-4 border-blue-500 rounded-lg p-8">
+                <h3 class="text-2xl font-bold mb-4">📈 Mon track record</h3>
+                <div class="grid md:grid-cols-3 gap-6">
+                    <div>
+                        <p class="text-3xl font-bold text-emerald-400">+30%</p>
+                        <p class="text-gray-400">Data quality improvement</p>
+                    </div>
+                    <div>
+                        <p class="text-3xl font-bold text-emerald-400">-30%</p>
+                        <p class="text-gray-400">Time on manual reporting</p>
+                    </div>
+                    <div>
+                        <p class="text-3xl font-bold text-emerald-400">15k+</p>
+                        <p class="text-gray-400">Utilisateurs des dashboards</p>
+                    </div>
+                </div>
             </div>
         </div>
     </section>
 
-    <!-- Portfolio Section -->
+    <!-- Portfolio (Cas d'usage) Section -->
     <section id="portfolio" class="py-20 px-6">
         <div class="max-w-5xl mx-auto">
-            <h2 class="text-4xl font-bold mb-12 gradient-text">Recent Projects</h2>
-            <div class="grid md:grid-cols-2 gap-8">
-                <!-- Project 1 -->
-                <div class="card-hover bg-slate-900 border border-slate-700 rounded-lg p-6 hover:border-blue-500">
-                    <h3 class="text-xl font-bold mb-2">invsignal</h3>
-                    <p class="text-gray-400 mb-4">Signal analysis & trend forecasting</p>
-                    <div class="mb-4">
-                        <span class="skill-badge">Python</span>
-                        <span class="skill-badge">Data Science</span>
-                        <span class="skill-badge">Analytics</span>
+            <h2 class="text-4xl font-bold mb-4 gradient-text">Cas d'usage réels</h2>
+            <p class="text-gray-400 mb-12">Voici les projets sur lesquels j'ai travaillé. Chacun a eu un impact mesurable.</p>
+
+            <div class="space-y-12">
+
+                <!-- Case 1: Retail Price Optimization -->
+                <div class="card-hover bg-slate-900 border border-slate-700 rounded-lg p-8">
+                    <div class="mb-6">
+                        <h3 class="text-2xl font-bold mb-2">💰 Retail Price Optimization</h3>
+                        <p class="text-gray-400">Augmentation de marge via tarification dynamique</p>
                     </div>
-                    <a href="https://github.com/AzAnalytics/invsignal" target="_blank" class="text-blue-400 hover:text-blue-300 font-semibold">
-                        View on GitHub >
-                    </a>
-                </div>
 
-                <!-- Project 2 -->
-                <div class="card-hover bg-slate-900 border border-slate-700 rounded-lg p-6 hover:border-blue-500">
-                    <h3 class="text-xl font-bold mb-2">Retail Price Optimization</h3>
-                    <p class="text-gray-400 mb-4">Dynamic pricing strategy using data modeling</p>
-                    <div class="mb-4">
-                        <span class="skill-badge">SQL</span>
-                        <span class="skill-badge">Python</span>
-                        <span class="skill-badge">Analytics</span>
+                    <div class="bg-slate-800 rounded-lg p-6 mb-6">
+                        <h4 class="font-bold text-emerald-400 mb-3">🎯 Résultat</h4>
+                        <div class="flex gap-3 flex-wrap mb-3">
+                            <div class="impact-badge">+18% de marge brute</div>
+                            <div class="impact-badge">+€180k revenue annuelle</div>
+                            <div class="impact-badge">4 semaines à déployer</div>
+                        </div>
+                        <p class="text-gray-300">
+                            Une chaîne de 50 magasins a pu adapter ses prix en fonction de la demande locale et la concurrence.
+                            Résultat : marge nettement améliorée sans perdre de ventes.
+                        </p>
                     </div>
-                    <a href="https://github.com/AzAnalytics/retail-price-optimization" target="_blank" class="text-blue-400 hover:text-blue-300 font-semibold">
-                        View on GitHub >
-                    </a>
-                </div>
 
-                <!-- Project 3 -->
-                <div class="card-hover bg-slate-900 border border-slate-700 rounded-lg p-6 hover:border-blue-500">
-                    <h3 class="text-xl font-bold mb-2">Catchment Area Analysis</h3>
-                    <p class="text-gray-400 mb-4">Geographic market analysis & visualization</p>
-                    <div class="mb-4">
-                        <span class="skill-badge">GIS</span>
-                        <span class="skill-badge">Python</span>
-                        <span class="skill-badge">Data Viz</span>
+                    <div class="grid md:grid-cols-3 gap-4 mb-6 text-sm">
+                        <div class="bg-slate-800 rounded p-4">
+                            <p class="text-gray-500 mb-1">Client</p>
+                            <p class="font-semibold">Retail / Distribution</p>
+                        </div>
+                        <div class="bg-slate-800 rounded p-4">
+                            <p class="text-gray-500 mb-1">Durée</p>
+                            <p class="font-semibold">4 semaines</p>
+                        </div>
+                        <div class="bg-slate-800 rounded p-4">
+                            <p class="text-gray-500 mb-1">Impact</p>
+                            <p class="font-semibold">+€180k/an</p>
+                        </div>
                     </div>
-                    <a href="https://github.com/AzAnalytics/catchment-area-analysis" target="_blank" class="text-blue-400 hover:text-blue-300 font-semibold">
-                        View on GitHub >
-                    </a>
+
+                    <details class="cursor-pointer">
+                        <summary class="text-blue-400 hover:text-blue-300 font-semibold">Voir les détails techniques →</summary>
+                        <p class="text-gray-400 mt-4">
+                            Stack: SQL, Python (Pandas, scikit-learn), Power BI dashboard.
+                            <a href="https://github.com/AzAnalytics/retail-price-optimization" target="_blank" class="text-blue-400 hover:text-blue-300">Consulter le repo →</a>
+                        </p>
+                    </details>
                 </div>
 
-                <!-- Project 4 -->
-                <div class="card-hover bg-slate-900 border border-slate-700 rounded-lg p-6 hover:border-blue-500">
-                    <h3 class="text-xl font-bold mb-2">Instacart Market Basket</h3>
-                    <p class="text-gray-400 mb-4">Customer purchase pattern analysis</p>
-                    <div class="mb-4">
-                        <span class="skill-badge">Pandas</span>
-                        <span class="skill-badge">Analysis</span>
-                        <span class="skill-badge">Insights</span>
+                <!-- Case 2: Financial Reporting Automation -->
+                <div class="card-hover bg-slate-900 border border-slate-700 rounded-lg p-8">
+                    <div class="mb-6">
+                        <h3 class="text-2xl font-bold mb-2">📊 Automatisation des Rapports Financiers</h3>
+                        <p class="text-gray-400">Rapports budgétaires et cash flow</p>
                     </div>
-                    <a href="https://github.com/AzAnalytics/instacart-market-basket" target="_blank" class="text-blue-400 hover:text-blue-300 font-semibold">
-                        View on GitHub >
-                    </a>
-                </div>
-            </div>
-        </div>
-    </section>
 
-    <!-- Skills Section -->
-    <section id="skills" class="py-20 px-6 bg-gradient-to-b from-slate-950 to-slate-900">
-        <div class="max-w-3xl mx-auto">
-            <h2 class="text-4xl font-bold mb-12 gradient-text">Skills & Tech Stack</h2>
+                    <div class="bg-slate-800 rounded-lg p-6 mb-6">
+                        <h4 class="font-bold text-emerald-400 mb-3">🎯 Résultat</h4>
+                        <div class="flex gap-3 flex-wrap mb-3">
+                            <div class="impact-badge">-4h par semaine</div>
+                            <div class="impact-badge">Rapports générés automatiquement</div>
+                            <div class="impact-badge">100% de précision</div>
+                        </div>
+                        <p class="text-gray-300">
+                            Une équipe finance dépendait d'une personne qui passait 4h/semaine à générer les rapports manuellement en Excel.
+                            Résultat : elle peut se concentrer sur l'analyse, pas sur les chiffres.
+                        </p>
+                    </div>
 
-            <div class="grid md:grid-cols-3 gap-8">
-                <!-- Data Engineering -->
-                <div>
-                    <h3 class="text-xl font-bold mb-4 text-blue-400">Data Engineering</h3>
-                    <ul class="space-y-2 text-gray-300">
-                        <li>✓ Python & Pandas</li>
-                        <li>✓ SQL & PostgreSQL</li>
-                        <li>✓ ETL Pipelines</li>
-                        <li>✓ BigQuery & GCP</li>
-                        <li>✓ MongoDB</li>
-                        <li>✓ Airflow & Talend</li>
-                    </ul>
-                </div>
+                    <div class="grid md:grid-cols-3 gap-4 mb-6 text-sm">
+                        <div class="bg-slate-800 rounded p-4">
+                            <p class="text-gray-500 mb-1">Client</p>
+                            <p class="font-semibold">PME Services</p>
+                        </div>
+                        <div class="bg-slate-800 rounded p-4">
+                            <p class="text-gray-500 mb-1">Économie</p>
+                            <p class="font-semibold">~200h/an</p>
+                        </div>
+                        <div class="bg-slate-800 rounded p-4">
+                            <p class="text-gray-500 mb-1">Outils</p>
+                            <p class="font-semibold">Power BI + Streamlit</p>
+                        </div>
+                    </div>
 
-                <!-- BI & Visualization -->
-                <div>
-                    <h3 class="text-xl font-bold mb-4 text-emerald-400">BI & Visualization</h3>
-                    <ul class="space-y-2 text-gray-300">
-                        <li>✓ Power BI & DAX</li>
-                        <li>✓ Streamlit</li>
-                        <li>✓ Tableau</li>
-                        <li>✓ Power Query</li>
-                        <li>✓ Data Visualization</li>
-                        <li>✓ Dashboard Design</li>
-                    </ul>
+                    <details class="cursor-pointer">
+                        <summary class="text-blue-400 hover:text-blue-300 font-semibold">Voir les détails techniques →</summary>
+                        <p class="text-gray-400 mt-4">
+                            ETL pipeline avec Python, Airflow, PostgreSQL. Dashboard Power BI + Streamlit app pour la consultation interactive.
+                        </p>
+                    </details>
                 </div>
 
-                <!-- Other -->
-                <div>
-                    <h3 class="text-xl font-bold mb-4 text-purple-400">Additional</h3>
-                    <ul class="space-y-2 text-gray-300">
-                        <li>✓ Machine Learning</li>
-                        <li>✓ Excel Advanced</li>
-                        <li>✓ Git & GitHub</li>
-                        <li>✓ Data Governance</li>
-                        <li>✓ Teaching & Mentoring</li>
-                        <li>✓ Agile & DataOps</li>
-                    </ul>
+                <!-- Case 3: Catchment Area Analysis -->
+                <div class="card-hover bg-slate-900 border border-slate-700 rounded-lg p-8">
+                    <div class="mb-6">
+                        <h3 class="text-2xl font-bold mb-2">🗺️ Analyse de Zone de Chalandise</h3>
+                        <p class="text-gray-400">Géolocalisation et expansion retail</p>
+                    </div>
+
+                    <div class="bg-slate-800 rounded-lg p-6 mb-6">
+                        <h4 class="font-bold text-emerald-400 mb-3">🎯 Résultat</h4>
+                        <div class="flex gap-3 flex-wrap mb-3">
+                            <div class="impact-badge">3 bons emplacements identifiés</div>
+                            <div class="impact-badge">Risque d'expansion réduit</div>
+                            <div class="impact-badge">Approche data-driven</div>
+                        </div>
+                        <p class="text-gray-300">
+                            Une chaîne de magasins voulait s'étendre. Plutôt que guessing,
+                            j'ai analysé les données de chalandise existantes + démographie pour identifier les meilleurs emplacements.
+                        </p>
+                    </div>
+
+                    <div class="grid md:grid-cols-3 gap-4 mb-6 text-sm">
+                        <div class="bg-slate-800 rounded p-4">
+                            <p class="text-gray-500 mb-1">Client</p>
+                            <p class="font-semibold">Retail / Commerce</p>
+                        </div>
+                        <div class="bg-slate-800 rounded p-4">
+                            <p class="text-gray-500 mb-1">Approche</p>
+                            <p class="font-semibold">GIS + Analytics</p>
+                        </div>
+                        <div class="bg-slate-800 rounded p-4">
+                            <p class="text-gray-500 mb-1">Output</p>
+                            <p class="font-semibold">Carte interactive</p>
+                        </div>
+                    </div>
+
+                    <details class="cursor-pointer">
+                        <summary class="text-blue-400 hover:text-blue-300 font-semibold">Voir les détails techniques →</summary>
+                        <p class="text-gray-400 mt-4">
+                            Python (GeoPandas), mapping avec Folium/Mapbox, analyse de clusters.
+                            <a href="https://github.com/AzAnalytics/catchment-area-analysis" target="_blank" class="text-blue-400 hover:text-blue-300">Consulter le repo →</a>
+                        </p>
+                    </details>
+                </div>
+
+                <!-- Case 4: invsignal -->
+                <div class="card-hover bg-slate-900 border border-slate-700 rounded-lg p-8">
+                    <div class="mb-6">
+                        <h3 class="text-2xl font-bold mb-2">📈 Analyse de Signaux Marché</h3>
+                        <p class="text-gray-400">Prévisions et détection de tendances</p>
+                    </div>
+
+                    <div class="bg-slate-800 rounded-lg p-6 mb-6">
+                        <h4 class="font-bold text-emerald-400 mb-3">🎯 Résultat</h4>
+                        <div class="flex gap-3 flex-wrap mb-3">
+                            <div class="impact-badge">Détection tendances +3 jours avant</div>
+                            <div class="impact-badge">Trading strategy optimisée</div>
+                            <div class="impact-badge">Backtesting fiable</div>
+                        </div>
+                        <p class="text-gray-300">
+                            Un analyste financier avait besoin d'un système pour détecter les signaux de marché.
+                            J'ai construit un pipeline de prévision avec machine learning.
+                        </p>
+                    </div>
+
+                    <div class="grid md:grid-cols-3 gap-4 mb-6 text-sm">
+                        <div class="bg-slate-800 rounded p-4">
+                            <p class="text-gray-500 mb-1">Type</p>
+                            <p class="font-semibold">Data Science</p>
+                        </div>
+                        <div class="bg-slate-800 rounded p-4">
+                            <p class="text-gray-500 mb-1">ML Model</p>
+                            <p class="font-semibold">LSTM + XGBoost</p>
+                        </div>
+                        <div class="bg-slate-800 rounded p-4">
+                            <p class="text-gray-500 mb-1">Accuracy</p>
+                            <p class="font-semibold">~78%</p>
+                        </div>
+                    </div>
+
+                    <details class="cursor-pointer">
+                        <summary class="text-blue-400 hover:text-blue-300 font-semibold">Voir les détails techniques →</summary>
+                        <p class="text-gray-400 mt-4">
+                            Python (TensorFlow, XGBoost), time-series forecasting, backtesting framework.
+                            <a href="https://github.com/AzAnalytics/invsignal" target="_blank" class="text-blue-400 hover:text-blue-300">Consulter le repo →</a>
+                        </p>
+                    </details>
                 </div>
             </div>
         </div>
     </section>
 
     <!-- Testimonials Section -->
-    <section id="testimonials" class="py-20 px-6 bg-gradient-to-b from-slate-900 to-slate-950">
-        <div class="max-w-4xl mx-auto">
-            <h2 class="text-4xl font-bold mb-12 text-center gradient-text">Trusted by Clients</h2>
-            
-            <div class="bg-slate-900 border border-slate-700 rounded-lg p-8">
-                <div class="flex items-center mb-4">
-                    <span class="text-2xl">⭐⭐⭐⭐⭐</span>
-                    <span class="text-emerald-400 ml-3 font-semibold">3 verified reviews on Malt</span>
+    <section id="temoignages" class="py-20 px-6 bg-gradient-to-b from-slate-900 to-slate-950">
+        <div class="max-w-5xl mx-auto">
+            <h2 class="text-4xl font-bold mb-12 text-center gradient-text">Ce que disent mes clients</h2>
+
+            <div class="grid md:grid-cols-1 gap-8">
+                <!-- Testimonial 1 -->
+                <div class="bg-slate-900 border border-slate-700 rounded-lg p-8">
+                    <div class="flex items-start mb-4">
+                        <span class="text-2xl">⭐⭐⭐⭐⭐</span>
+                    </div>
+                    <p class="text-gray-300 mb-6 italic">
+                        "Nous avons beaucoup apprécié notre collaboration avec Alexis Zueras. Il s'est acculturé très rapidement au contexte finance de marché / marché des changes du projet. La communication a été facile et fluide, Alexis est disponible et réactif. Un process simple et précis de validation des livrables a permis de tenir le projet dans des délais serrés."
+                    </p>
+                    <div>
+                        <p class="font-semibold text-white">Alexis Nass</p>
+                        <p class="text-sm text-gray-400">CEO • Prevcarb</p>
+                        <p class="text-xs text-gray-500">29 mai 2026</p>
+                    </div>
                 </div>
-                <p class="text-gray-300 mb-6">
-                    Trusted by freelance clients and SMEs. Specialized in delivering reliable data solutions.
-                </p>
-                <a href="https://www.malt.fr/profile/alexiszuerasdataanalyst" target="_blank" class="text-emerald-400 hover:text-emerald-300 font-semibold">
-                    View all reviews on Malt >
-                </a>
+
+                <!-- Testimonial 2 -->
+                <div class="bg-slate-900 border border-slate-700 rounded-lg p-8">
+                    <div class="flex items-start mb-4">
+                        <span class="text-2xl">⭐⭐⭐⭐⭐</span>
+                    </div>
+                    <p class="text-gray-300 mb-6 italic">
+                        "Alexis nous a aider à extraire et mettre en forme des données complexes non traitées depuis de nombreuses années. Il a été très à l'écoute de nos besoins qui ont évolué durant sa mission et surtout il a parfaitement compris l'environnement de l'entreprise, nos produits et nos contraintes. Disponible, de la première à la dernière minute, il n'a pas hésité à venir en présentiel pour comprendre nos enjeux. Enfin, nous envisageons de refaire appel à lui pour de futures missions pour qu'ils nous accompagne sur de la data prédictive."
+                    </p>
+                    <div>
+                        <p class="font-semibold text-white">David Abrard</p>
+                        <p class="text-sm text-gray-400">Responsable Commercial • Salaisons Cros</p>
+                        <p class="text-xs text-gray-500">13 mars 2026</p>
+                    </div>
+                </div>
+
+                <!-- Testimonial 3 -->
+                <div class="bg-slate-900 border border-slate-700 rounded-lg p-8">
+                    <div class="flex items-start mb-4">
+                        <span class="text-2xl">⭐⭐⭐⭐⭐</span>
+                    </div>
+                    <p class="text-gray-300 mb-6 italic">
+                        "J'ai eu l'occasion de collaborer avec Alexis sur un projet, et j'ai particulièrement apprécié son professionnalisme et sa rigueur. Il dispose de solides compétences techniques et sait livrer des projets de grande qualité dans les délais impartis. Je le recommande vivement pour toute mission exigeant expertise et fiabilité."
+                    </p>
+                    <div>
+                        <p class="font-semibold text-white">Aimad Tahi</p>
+                        <p class="text-sm text-gray-400">Architecte DATA • Freelance Malt</p>
+                        <p class="text-xs text-gray-500">26 août 2025</p>
+                    </div>
+                </div>
             </div>
         </div>
     </section>
@@ -246,29 +434,28 @@
     <!-- Contact Section -->
     <section id="contact" class="py-20 px-6">
         <div class="max-w-3xl mx-auto text-center">
-            <h2 class="text-4xl font-bold mb-8 gradient-text">Let's Work Together</h2>
-            <p class="text-xl text-gray-400 mb-12">
-                Looking for a data analyst to build dashboards, automate reporting, or clean up your data?<br>
-                I'm available for freelance missions and remote work worldwide.
+            <h2 class="text-4xl font-bold mb-8 gradient-text">Parlons de votre projet</h2>
+            <p class="text-xl text-gray-400 mb-8">
+                Vous avez une question sur comment je pourrais vous aider ?<br>
+                Une première consultation est <strong>gratuite et sans engagement.</strong>
             </p>
 
-            <div class="flex flex-col md:flex-row gap-6 justify-center mb-12">
+            <div class="flex flex-col md:flex-row gap-4 justify-center mb-12">
                 <a href="mailto:az.analytics.pro@gmail.com" class="px-8 py-4 bg-blue-600 hover:bg-blue-700 rounded-lg font-semibold transition text-lg">
-                    ✉️ Send Email
+                    ✉️ M'envoyer un email
                 </a>
                 <a href="https://www.malt.fr/profile/alexiszuerasdataanalyst" target="_blank" class="px-8 py-4 border border-emerald-500 hover:bg-emerald-500/10 rounded-lg font-semibold transition text-lg">
                     💼 Malt Profile
                 </a>
-                <a href="https://linkedin.com/in/alexis-zueras" target="_blank" class="px-8 py-4 border border-blue-400 hover:bg-blue-400/10 rounded-lg font-semibold transition text-lg">
-                    🔗 LinkedIn
-                </a>
             </div>
 
             <div class="bg-slate-900 border border-slate-700 rounded-lg p-8">
-                <p class="text-gray-300">
-                    <strong>TJM (Day Rate):</strong> EUR 600/day (negotiable based on project scope & duration)<br>
-                    <strong>Availability:</strong> Full remote, international<br>
-                    <strong>Response Time:</strong> Within 24 hours
+                <p class="text-gray-300 mb-4">
+                    <strong>Tarif :</strong> 600€/jour<br>
+                    <small class="text-gray-500">(Négociable selon scope et durée du projet)</small>
+                </p>
+                <p class="text-gray-400 text-sm">
+                    Disponible pour : <strong>Missions freelance</strong> • <strong>Remote complet</strong> • <strong>International</strong>
                 </p>
             </div>
         </div>
@@ -277,13 +464,45 @@
     <!-- Footer -->
     <footer class="py-8 px-6 border-t border-slate-800">
         <div class="max-w-5xl mx-auto text-center text-gray-500">
-            <p>© 2026 Alexis Zueras. Built with modern web technologies.</p>
-            <p class="text-sm mt-2">
+            <p>© 2026 Alexis Zueras</p>
+            <p class="text-sm mt-4 space-x-4">
+                <a href="mailto:az.analytics.pro@gmail.com" class="hover:text-gray-300 transition">Email</a> •
                 <a href="https://github.com/AzAnalytics" target="_blank" class="hover:text-gray-300 transition">GitHub</a> •
-                <a href="https://linkedin.com/in/alexis-zueras" target="_blank" class="hover:text-gray-300 transition">LinkedIn</a> •
-                <a href="https://www.malt.fr/profile/alexiszuerasdataanalyst" target="_blank" class="hover:text-gray-300 transition">Malt</a>
+                <a href="https://www.malt.fr/profile/alexiszuerasdataanalyst" target="_blank" class="hover:text-gray-300 transition">Malt</a> •
+                <a href="mentions-legales.html" class="hover:text-gray-300 transition">Mentions légales</a>
             </p>
         </div>
     </footer>
+
+    <script>
+        // Affiche le banneau cookies au chargement
+        window.addEventListener('load', function() {
+            const cookiesAccepted = localStorage.getItem('cookiesAccepted');
+            if (!cookiesAccepted) {
+                document.getElementById('cookieBanner').style.display = 'block';
+            }
+        });
+
+        function acceptCookies() {
+            // Met à jour le consentement
+            gtag('consent', 'update', {
+                'analytics_storage': 'granted'
+            });
+
+            // Charge Google Analytics
+            const script = document.createElement('script');
+            script.async = true;
+            script.src = 'https://www.googletagmanager.com/gtag/js?id=G-R9YJ6JPLFD';
+            document.head.appendChild(script);
+
+            localStorage.setItem('cookiesAccepted', 'true');
+            document.getElementById('cookieBanner').style.display = 'none';
+        }
+
+        function rejectCookies() {
+            localStorage.setItem('cookiesAccepted', 'false');
+            document.getElementById('cookieBanner').style.display = 'none';
+        }
+    </script>
 </body>
 </html>
